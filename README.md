@@ -1,4 +1,4 @@
-# 🔐 Caesar Cipher Tool (Python GUI)
+# 🔐 Caesar Cipher Tool (Python GUI) - Prodigy InfoTech
 
 ![Caesar Cipher GUI](screenshot.png)
 
